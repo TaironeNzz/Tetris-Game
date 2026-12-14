@@ -4,12 +4,6 @@ Versão do clássico jogo **Tetris** desenvolvida em Python, para rodar no termi
 
 O desafio simulava o processo seletivo de estágio da Blizzard Entertainment: criar uma versão do Tetris com **peças em posições e rotações aleatórias** e uma **peça bomba**, usando modularização e **sem bibliotecas de jogos** (pygame, Panda3D, Godot etc.).
 
-- **Autor:** Tairone de Jesus Lima
-- **Instituição:** Universidade Estadual de Feira de Santana (UEFS)
-- **Concluído em:** 28/10/2024
-- **Linguagem:** Python 3.12.7 ou superior
-- **Bibliotecas:** `curses`, `random`, `time` (e `windows-curses` no Windows)
-
 ---
 
 ## 📋 Sumário
@@ -179,7 +173,6 @@ Durante o desenvolvimento foram usados:
 ## 🛠️ Solução de problemas
 
 **Os quadrados (emojis) não aparecem**
-- Adicione `import locale` e `locale.setlocale(locale.LC_ALL, '')` antes de usar o `curses`.
 - Use o **Windows Terminal** (ou o terminal do MSYS2 UCRT64) em vez do terminal integrado do VS Code.
 - Como alternativa, troque os emojis por texto: `⬛` → `". "`, `🟩` → `"[]"`, `🟦` → `"<>"`.
 
