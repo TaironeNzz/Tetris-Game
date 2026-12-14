@@ -1,4 +1,4 @@
-#Autor: Tairone de Jesus Lima
+#Autor: Tairone Lima
 #Componente curricular: MI algoritmos 1
 #Concluído em: 28/10/2024
 #Eu declaro que este código foi elaborado por mim de forma individual e não contém nenhum
